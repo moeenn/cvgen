@@ -5,6 +5,7 @@ requires-python = ">=3.13"
 dependencies = [
     "jinja2>=3.1.6",
     "pydantic>=2.13.5",
+    "weasyprint>=70.0",
 ]
 
 [project.optional-dependencies]

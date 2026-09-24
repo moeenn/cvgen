@@ -5,6 +5,7 @@ import os
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from pydantic import BaseModel
+from weasyprint import CSS, HTML
 
 
 class Contact(BaseModel):
@@ -54,6 +55,7 @@ def load_data() -> ResumeData:
 
 def main() -> None:
     data = load_data()
+    print("[INFO] resume.json read and parsed")
 
     env = Environment(
         loader=FileSystemLoader("templates"),
@@ -65,7 +67,21 @@ def main() -> None:
 
     template = env.get_template("resume.html")
     html = template.render(data=data)
-    print(html)
+    print("[INFO] html rendered")
+
+    out_path = "resume.pdf"
+    if os.path.exists(out_path):
+        print("[INFO] old resume.pdf removed")
+        os.remove(out_path)
+
+    HTML(string=html).write_pdf(
+        out_path,
+        stylesheets=[
+            CSS(filename="public/style.css"),
+            CSS(string="@page { @bottom-right { content: none; } }"),
+        ],
+    )
+    print("[INFO] pdf written to disk")
 
 
 if __name__ == "__main__":

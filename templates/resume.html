@@ -4,138 +4,97 @@
 		<meta charset="UTF-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<link href="/public/output.css" rel="stylesheet" />
+		<link href="/public/style.css" rel="stylesheet" />
 		<title>Resume</title>
 	</head>
 
 	<body>
-		<div class="text-stone-900 bg-white">
-			<div class="">
-				<section>
-					<div class="flex">
-						<h1
-							id="name"
-							class="text-3xl font-medium font-serif inline"
-						>
-							{{ data.name }}
-						</h1>
-
-						<span class="mx-2 my-auto">-</span>
-
-						<h2
-							id="tagline"
-							class="text-xl text-stone-700 inline self-center"
-						>
-							{{ data.tagline }}
-						</h2>
-					</div>
-
-					<div class="flex space-x-6 text-cyan-700">
-						{% for contact in data.contact %}
-						<a href="{{ contact.link }}" target="_blank"
-							>{{ contact.text }}</a
-						>
-						{% endfor %}
-					</div>
-				</section>
-
-				<section class="mt-8">
-					<h3 class="text-lg mb-2 pb-1 border-b border-slate-300">
-						Professional Summary
-					</h3>
-					<p class="leading-6">{{ data.summary }}</p>
-				</section>
-
-				<section class="mt-8">
-					<h3 class="text-lg mb-2 pb-1 border-b border-slate-300">
-						Skills
-					</h3>
-
-					<table class="w-full">
-						<thead>
-							<colgroup>
-								<col width="170px" />
-								<col width="auto" />
-							</colgroup>
-						</thead>
-						<tbody class="leading-6">
-							{% for skill in data.skills %}
-							<tr class="pb-4">
-								<td class="font-medium align-baseline">
-									{{ skill.name }}
-								</td>
-								<td id="{{ skill.name }}">
-									{{ skill.details }}
-								</td>
-							</tr>
-							{% endfor %}
-						</tbody>
-					</table>
-				</section>
-
-				<section class="mt-8">
-					<h3 class="text-lg mb-2 pb-1 border-b border-slate-300">
-						Work History
-					</h3>
-
-					<div id="work-history">
-						{% for history in data.work_history %}
-						<div class="mb-6">
-							<div class="flex justify-between">
-								<div>
-									<p>
-										<span class="font-medium"
-											>{{ history.role }},</span
-										>
-										<span
-											>{{ history.company_name }} – {{
-											history.location}}</span
-										>
-									</p>
-								</div>
-								<div>
-									<p>
-										{{ history.start_date }} – {{
-										history.end_date }}
-									</p>
-								</div>
-							</div>
-							<div>
-								<ul class="list-disc pl-5 leading-6">
-									{% for det in history.details %}
-									<li>{{ det }}</li>
-									{% endfor %}
-								</ul>
-							</div>
-						</div>
-						{% endfor %}
-					</div>
-				</section>
-
-				<section class="mt-8">
-					<h3 class="text-lg mb-2 pb-1 border-b border-slate-300">
-						Education
-					</h3>
-
-					{% for ed in data.education %}
-					<div>
-						<div class="flex justify-between mb-1 text-lg">
-							<div>
-								<p>
-									<span class="font-medium">
-										{{ ed.school_name }}
-									</span>
-									<span>– {{ ed.degree }}</span>
-								</p>
-							</div>
-							<div>
-								<p>{{ ed.year }}</p>
-							</div>
-						</div>
-					</div>
-					{% endfor %}
-				</section>
+		<section>
+			<div class="intro">
+				<h1 id="name">{{ data.name }}</h1>
+				<h2 id="tagline">{{ data.tagline }}</h2>
 			</div>
-		</div>
+
+			<div>
+				{% for contact in data.contact %}
+				<a href="{{ contact.link }}" target="_blank" class="contact">
+					{{ contact.text }}</a
+				>
+				{% endfor %}
+			</div>
+		</section>
+
+		<section>
+			<h3>Professional Summary</h3>
+			<p>{{ data.summary }}</p>
+		</section>
+
+		<section>
+			<h3>Skills</h3>
+
+			<div>
+				{% for skill in data.skills %}
+				<p class="skill">
+					<span class="label">{{ skill.name }}</span>
+					<span class="details">{{ skill.details }}</span>
+				</p>
+				{% endfor %}
+			</div>
+		</section>
+
+		<section>
+			<h3>Work History</h3>
+
+			<div id="work-history">
+				{% for history in data.work_history %}
+				<div>
+					<div>
+						<div>
+							<p>
+								<span class="bold">{{ history.role }},</span>
+								<span
+									>{{ history.company_name }} – {{
+									history.location}}</span
+								>
+							</p>
+						</div>
+						<div>
+							<p class="italic text-sm">
+								{{ history.start_date }} – {{ history.end_date
+								}}
+							</p>
+						</div>
+					</div>
+					<div>
+						<ul>
+							{% for det in history.details %}
+							<li>{{ det }}</li>
+							{% endfor %}
+						</ul>
+					</div>
+				</div>
+				{% endfor %}
+			</div>
+		</section>
+
+		<section>
+			<h3>Education</h3>
+
+			{% for ed in data.education %}
+			<div>
+				<div>
+					<div>
+						<p>
+							<span class="bold">{{ ed.degree }}</span>
+							<span>- {{ ed.school_name }} </span>
+						</p>
+					</div>
+					<div>
+						<p class="italic text-sm">{{ ed.year }}</p>
+					</div>
+				</div>
+			</div>
+			{% endfor %}
+		</section>
 	</body>
 </html>

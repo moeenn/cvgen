@@ -22,8 +22,12 @@
 			"details": "Python, Typescript, Javascript"
 		},
 		{
+			"name": "AI",
+			"details": "Claude Code, DeepSeek, LLM integration, MCP"
+		},
+		{
 			"name": "Backend",
-			"details": "FastAPI, Flask, Express, Nest.js, Next.js, REST APIs, GraphQL, WebSockets, Microservices, API Integration, AI/ML & LLM integration"
+			"details": "FastAPI, Flask, Express, Nest.js, Next.js, REST APIs, GraphQL, WebSockets, Microservices, API Integration"
 		},
 		{
 			"name": "Frontend",
