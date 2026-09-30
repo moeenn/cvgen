@@ -19,7 +19,7 @@
 	"skills": [
 		{
 			"name": "Languages",
-			"details": "Python, Typescript, Javascript"
+			"details": "Golang, Python, Typescript / Javascript"
 		},
 		{
 			"name": "AI",
@@ -27,7 +27,7 @@
 		},
 		{
 			"name": "Backend",
-			"details": "FastAPI, Flask, Express, Nest.js, Next.js, REST APIs, GraphQL, WebSockets, Microservices, API Integration"
+			"details": "Chi, Echo, FastAPI, Express, Nest.js, Next.js, REST APIs, GraphQL, WebSockets, Microservices, API Integration"
 		},
 		{
 			"name": "Frontend",
