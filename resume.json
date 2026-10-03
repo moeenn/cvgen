@@ -31,11 +31,15 @@
 		},
 		{
 			"name": "Frontend",
-			"details": "React, TailwindCSS, Redux Toolkit, HTML/CSS, Responsive Design"
+			"details": "React, TailwindCSS, Redux Toolkit, Zustand, HTML/CSS, Responsive Design"
 		},
 		{
 			"name": "Databases",
 			"details": "PostgreSQL, MongoDB, Sqlite, SQL Query Optimization, NoSQL & Relational Database Design"
+		},
+		{
+			"name": "Message Brokers",
+			"details": "Kafka, RabbitMQ, Google Pub/Sub"
 		},
 		{
 			"name": "Cloud & DevOps",
@@ -81,7 +85,7 @@
 			"details": [
 				"Built communication layer for microservices, incorporating techniques like deadlines, retries and dead-letter queues, guaranteeing reliable and resilient message-passing between services.",
 				"Designed a highly-available & idempotency service, generating 1000+ QR codes per hour.",
-				"Built an AI-powered CLI tool for internal usage by the marketing department, normalizing 10+ image formats to JPG and reduces file sizes by up to 80%.",
+				"Built AI-powered CLI tool for marketing department, normalizing 10+ image formats to JPG and reduces file sizes by up to 80%.",
 				"Integrated deep learning models (OpenCV ESPCN) for intelligent image upscaling (upto 3x), outperforming traditional interpolation methods."
 			]
 		},
