@@ -3,7 +3,7 @@
 	"tagline": "Senior Software Engineer",
 	"contact": [
 		{
-			"text": "+92 336-4220030",
+			"text": "0336-4220030 (Whatsapp)",
 			"link": "tel:+923364220030"
 		},
 		{
@@ -19,7 +19,7 @@
 	"skills": [
 		{
 			"name": "Languages",
-			"details": "Golang, Python, Typescript / Javascript"
+			"details": "Javascript, Typescript, Python"
 		},
 		{
 			"name": "AI",
@@ -27,11 +27,11 @@
 		},
 		{
 			"name": "Backend",
-			"details": "Chi, Echo, FastAPI, Express, Nest.js, Next.js, REST APIs, GraphQL, WebSockets, Microservices, API Integration"
+			"details": "Node.js, Express.js, Fastify, NestJS, Next.js, FastAPI, REST APIs, GraphQL, WebSockets, Microservices, API Integration"
 		},
 		{
 			"name": "Frontend",
-			"details": "React, TailwindCSS, Redux Toolkit, Zustand, HTML/CSS, Responsive Design"
+			"details": "React, Vue.js, TailwindCSS, Redux Toolkit, Zustand, Pinia, HTML/CSS, Responsive Design"
 		},
 		{
 			"name": "Databases",
