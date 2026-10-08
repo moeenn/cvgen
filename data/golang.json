@@ -1,0 +1,106 @@
+{
+	"name": "Muhammad Moeen",
+	"tagline": "Senior Backend Engineer",
+	"contact": [
+		{
+			"text": "+92 336-4220030",
+			"link": "tel:+923364220030"
+		},
+		{
+			"text": "moeen.v8@gmail.com",
+			"link": "mailto:moeen.v8@gmail.com"
+		},
+		{
+			"text": "linkedin.com/in/moeenn",
+			"link": "https://linkedin.com/in/moeenn"
+		}
+	],
+	"summary": "Senior software engineer with +6 years of experience building web applications for established businesses and startups. Track record of leading small teams through full life-cycle of projects; scope definition & architecture, implementation & testing though to deployment, monitoring & maintenance. Architected and implemented multiple data ingestion pipelines with +99% success rate.",
+	"skills": [
+		{
+			"name": "Languages",
+			"details": "Golang, Javascript"
+		},
+		{
+			"name": "AI",
+			"details": "Claude Code, DeepSeek, LLM integration"
+		},
+		{
+			"name": "Backend",
+			"details": "REST APIs, GraphQL, GRPC, WebSockets, Microservices, API Integration"
+		},
+		{
+			"name": "Databases",
+			"details": "PostgreSQL, MongoDB, Sqlite, SQL Query Optimization, NoSQL & Relational Database Design"
+		},
+		{
+			"name": "Message Brokers",
+			"details": "Kafka, RabbitMQ, Google Pub/Sub"
+		},
+		{
+			"name": "Cloud & DevOps",
+			"details": "AWS, GCP, Docker, Linux, Bash, Git, Github Actions"
+		}
+	],
+	"work_history": [
+		{
+			"role": "Lead Engineer",
+			"company_name": "YourATeam",
+			"location": "Remote",
+			"start_date": "Aug 2025",
+			"end_date": "Present",
+			"details": [
+				"Integrated AI Inference to analyze data and trends to generate business insights and reports, eliminating manual effor.",
+				"Engineered data ingestion pipeline pulling data from services like Airbnb, Booking.com and VRBO, achieving +99% sync success.",
+				"Built highly-interactive and flexible reporting dashboards related to market performance of short-term rental properties, 30+ distinct reports aiding strategic decisions.",
+				"Optimized mobile user experience by using lightweight techniques like HTMX and Alpine.js, to reduce page sizes by 93% (+1MB to under 70KB) and improve time-to-interactivity."
+			]
+		},
+		{
+			"role": "Back-end Engineer",
+			"company_name": "The Moonshot Factory",
+			"location": "Remote",
+			"start_date": "Sep 2024",
+			"end_date": "Jul 2025",
+			"details": [
+				"Optimized complex multi-table relational queries by migrating core microservices to Neo4j, reducing query latency by 99.5% (60s to <300ms).",
+				"Built a GraphQL authorization framework enabling microservices to declare resource-level access rules, eliminating duplicate logic, and accelerating feature development.",
+				"Implemented AWS and GCP service integrations for on-demand and event-based crawling of IT asset data. Enabled continuous, up-to-date inventory insights across cloud environments."
+			]
+		},
+		{
+			"role": "Full-stack Engineer",
+			"company_name": "Stack360",
+			"location": "Lahore, Punjab​",
+			"start_date": "Nov 2023",
+			"end_date": "Sep 2024",
+			"details": [
+				"Built communication layer for microservices, incorporating techniques like deadlines, retries and dead-letter queues, guaranteeing reliable and resilient message-passing between services.",
+				"Designed a highly-available & idempotency service, generating 1000+ QR codes per hour.",
+				"Built AI-powered CLI tool for marketing department, normalizing 10+ image formats to JPG and reduces file sizes by up to 80%.",
+				"Integrated deep learning models (OpenCV ESPCN) for intelligent image upscaling (upto 3x), outperforming traditional interpolation methods."
+			]
+		},
+		{
+			"role": "Full-stack Engineer",
+			"company_name": "OSO Software Outsourcing",
+			"location": "Lahore, Punjab",
+			"start_date": "Mar 2020",
+			"end_date": "Oct 2023",
+			"details": [
+      "Owned end-to-end delivery for 10+ client projects scoping, implementing backend APIs, and shipping production releases.",
+      "Built a backend with 150+ REST endpoints and 400 integration tests in a 3-month period to secure reliable deployments and faster iteration.",
+      "Architected an end-to-end AI candidate screening pipeline using OpenAI, Whisper, and D-ID facial animation. Automated initial interviews for 50+ candidates weekly, significantly reducing HR overhead while maintaining high engagement.",
+      "Built a platform enabling legal firms to dynamically create, sign, and share complex documents, cutting drafting time in half.",
+      "Held sessions with clients to outline scope of work, system requirements and workflow documents for 25+ projects, leading to effective project planning and costing-estimation."
+			]
+		}
+	],
+	"education": [
+		{
+			"school_name": "Pak-AIMS",
+			"degree": "Bachelors of Computer Science (BSCS)",
+			"year": 2020
+		}
+	]
+}

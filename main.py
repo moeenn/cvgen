@@ -2,6 +2,7 @@
 
 import json
 import os
+import sys
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from pydantic import BaseModel
@@ -43,19 +44,19 @@ class ResumeData(BaseModel):
     education: list[EducationEntry]
 
 
-def load_data() -> ResumeData:
-    input_file = "resume.json"
+def load_data(input_file: str) -> ResumeData:
     if not os.path.exists(input_file):
         raise FileNotFoundError(f"{input_file} not found")
 
-    with open("resume.json", "rt") as file:
+    with open(input_file, "rt") as file:
         raw = json.load(file)
         return ResumeData(**raw)
 
 
-def main() -> None:
-    data = load_data()
-    print("[INFO] resume.json read and parsed")
+def main(args: list[str]) -> None:
+    input_file = args[0] if len(args) > 0 else "resume.json"
+    data = load_data(input_file)
+    print(f"[INFO] {input_file} read and parsed")
 
     env = Environment(
         loader=FileSystemLoader("templates"),
@@ -69,9 +70,9 @@ def main() -> None:
     html = template.render(data=data)
     print("[INFO] html rendered")
 
-    out_path = "resume.pdf"
+    out_path = "Resume - Moeen.pdf"
     if os.path.exists(out_path):
-        print("[INFO] old resume.pdf removed")
+        print("[INFO] removed old resume pdf")
         os.remove(out_path)
 
     HTML(string=html).write_pdf(
@@ -85,7 +86,10 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    args = sys.argv[1:]
     try:
-        main()
+        main(args)
     except KeyboardInterrupt:
         print("ctrl+c: exiting...")
+    except FileNotFoundError as e:
+        print(f"error: {e}")
