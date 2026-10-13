@@ -15,7 +15,7 @@
 			"link": "https://linkedin.com/in/moeenn"
 		}
 	],
-	"summary": "Senior software engineer with +6 years of experience building web applications for established businesses and startups. Track record of leading small teams through full life-cycle of projects; scope definition & architecture, implementation & testing though to deployment, monitoring & maintenance. Architected and implemented multiple data ingestion pipelines with +99% success rate.",
+	"summary": "Senior software engineer with +6 years of experience building web applications for established businesses and startups. Track record of leading teams through full life-cycle of projects; scope definition & architecture, implementation & testing though to deployment, monitoring & maintenance. Architected and implemented multiple data ingestion pipelines with +99% success rate.",
 	"skills": [
 		{
 			"name": "Languages",
@@ -23,15 +23,15 @@
 		},
 		{
 			"name": "AI",
-			"details": "Claude Code, DeepSeek, LLM integration"
+			"details": "Claude Code, Gemini, DeepSeek"
 		},
 		{
 			"name": "Backend",
-			"details": "REST APIs, GraphQL, GRPC, WebSockets, Microservices, API Integration"
+			"details": "REST APIs, GraphQL, GRPC, WebSockets, Microservices, API Integration, LLM integration"
 		},
 		{
 			"name": "Databases",
-			"details": "PostgreSQL, MongoDB, Sqlite, SQL Query Optimization, NoSQL & Relational Database Design"
+			"details": "PostgreSQL, MongoDB, SQL Query Optimization, NoSQL & Relational Database Design"
 		},
 		{
 			"name": "Message Brokers",
@@ -39,7 +39,7 @@
 		},
 		{
 			"name": "Cloud & DevOps",
-			"details": "AWS, GCP, Docker, Linux, Bash, Git, Github Actions"
+			"details": "AWS EC2, AWS RDS, AWS S3, AWS S3, AWS Lightsail, Docker, Linux, Bash, Git, Github Actions"
 		}
 	],
 	"work_history": [

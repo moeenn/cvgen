@@ -15,7 +15,7 @@
 			"link": "https://linkedin.com/in/moeenn"
 		}
 	],
-	"summary": "Senior software engineer with 6+ years of experience building and maintaining web applications for established businesses and startups. Track record of leading teams (2-4 members) through full life-cycle of projects; scope definition & architecture, implementation & testing though to deployment, monitoring and maintenance. Architected and implemented multiple data ingestion pipelines with +99% success rate.",
+	"summary": "Senior software engineer with 6+ years of experience building and maintaining web applications for established businesses and startups. Track record of leading teams (2-4 members) through full life-cycle of projects; scope definition & architecture, implementation & testing though to deployment, monitoring and maintenance. Architected and implemented multiple ETL pipelines with +99% success rate.",
 	"skills": [
 		{
 			"name": "Languages",
@@ -23,11 +23,11 @@
 		},
 		{
 			"name": "AI",
-			"details": "Claude Code, DeepSeek, LLM integration, MCP"
+			"details": "Claude Code, Gemini, DeepSeek, LLM integration"
 		},
 		{
 			"name": "Backend",
-			"details": "Node.js, Express.js, Fastify, NestJS, Next.js, FastAPI, REST APIs, GraphQL, WebSockets, Microservices, API Integration"
+			"details": "Node.js, Express.js, Fastify, NestJS, Next.js, FastAPI, REST APIs, GraphQL, WebSockets, Microservices"
 		},
 		{
 			"name": "Frontend",
@@ -43,11 +43,11 @@
 		},
 		{
 			"name": "Cloud & DevOps",
-			"details": "AWS, GCP, Docker, Linux, Git, Github Actions"
+			"details": "AWS EC2, AWS RDS, AWS S3, AWS S3, AWS Lightsail, Docker, Linux, Bash, Git, Github Actions"
 		},
 		{
 			"name": "Practices",
-			"details": "CI-CD, Agile / Scrum, Unit / Integration Testing, Technical Documentation"
+			"details": "CI-CD, Agile, Scrum, Unit & Integration Testing, Technical Documentation"
 		}
 	],
 	"work_history": [
