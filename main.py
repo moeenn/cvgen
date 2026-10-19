@@ -37,6 +37,7 @@ class EducationEntry(BaseModel):
 class ResumeData(BaseModel):
     name: str
     tagline: str
+    location: str
     contact: list[Contact]
     summary: str
     skills: list[Skill]
@@ -78,7 +79,6 @@ def main(args: list[str]) -> None:
     HTML(string=html).write_pdf(
         out_path,
         stylesheets=[
-            CSS(filename="public/style.css"),
             CSS(string="@page { @bottom-right { content: none; } }"),
         ],
     )

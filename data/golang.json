@@ -1,6 +1,7 @@
 {
 	"name": "Muhammad Moeen",
-	"tagline": "Senior Backend Engineer",
+	"tagline": "Senior Backend Engineer - Go, Distributed Systems, Data Pipelines",
+	"location": "Lahore, Pakistan",
 	"contact": [
 		{
 			"text": "+92 336-4220030",
@@ -13,33 +14,41 @@
 		{
 			"text": "linkedin.com/in/moeenn",
 			"link": "https://linkedin.com/in/moeenn"
+		},
+		{
+			"text": "github.com/moeenn",
+			"link": "https://github.com/moeenn"
 		}
 	],
-	"summary": "Senior software engineer with +6 years of experience building web applications for established businesses and startups. Track record of leading teams through full life-cycle of projects; scope definition & architecture, implementation & testing though to deployment, monitoring & maintenance. Architected and implemented multiple data ingestion pipelines with +99% success rate.",
+	"summary": "Senior backend engineer with 6+ years building and leading delivery of data-intensive systems in Go: ingestion pipelines, GraphQL/gRPC microservices, and LLM-powered features.",
 	"skills": [
 		{
 			"name": "Languages",
-			"details": "Golang, Javascript"
-		},
-		{
-			"name": "AI",
-			"details": "Claude Code, Gemini, DeepSeek"
+			"details": "Golang, JavaScript, TypeScript, Python, SQL"
 		},
 		{
 			"name": "Backend",
-			"details": "REST APIs, GraphQL, GRPC, WebSockets, Microservices, API Integration, LLM integration"
-		},
-		{
-			"name": "Databases",
-			"details": "PostgreSQL, MongoDB, SQL Query Optimization, NoSQL & Relational Database Design"
+			"details": "REST APIs, GraphQL, gRPC, WebSockets"
 		},
 		{
 			"name": "Message Brokers",
 			"details": "Kafka, RabbitMQ, Google Pub/Sub"
 		},
 		{
+			"name": "Databases",
+			"details": "PostgreSQL, MongoDB, Neo4j, SQL Query Optimization, NoSQL & Relational Database Design"
+		},
+		{
+			"name": "Architecture",
+			"details": "Microservices, Event-Driven Design, Idempotency, DQL, API Integration"
+		},
+		{
 			"name": "Cloud & DevOps",
-			"details": "AWS EC2, AWS RDS, AWS S3, AWS S3, AWS Lightsail, Docker, Linux, Bash, Git, Github Actions"
+			"details": "AWS EC2, AWS RDS, AWS S3, AWS Lightsail, GCP, Docker, Linux, Bash, Git, GitHub Actions"
+		},
+		{
+			"name": "LLM Integration",
+			"details": "OpenAI, Gemini"
 		}
 	],
 	"work_history": [
@@ -50,56 +59,54 @@
 			"start_date": "Aug 2025",
 			"end_date": "Present",
 			"details": [
-				"Integrated AI Inference to analyze data and trends to generate business insights and reports, eliminating manual effor.",
-				"Engineered data ingestion pipeline pulling data from services like Airbnb, Booking.com and VRBO, achieving +99% sync success.",
+				"ntegrated the Gemini API to analyze trends in booking data and auto-generate business insight reports, saving 20+ hours of manual work weekly.",
+				"Engineered data ingestion pipeline pulling 100,000+ records daily from services like Airbnb, Booking.com and VRBO, achieving 99%+ sync success through upserts, retries and exponential backoff.",
 				"Built highly-interactive and flexible reporting dashboards related to market performance of short-term rental properties, 30+ distinct reports aiding strategic decisions.",
-				"Optimized mobile user experience by using lightweight techniques like HTMX and Alpine.js, to reduce page sizes by 93% (+1MB to under 70KB) and improve time-to-interactivity."
+				"Optimized mobile user experience by using lightweight techniques like HTMX and Alpine.js, to reduce page sizes by 93% (1MB+ to under 70KB) and improve time-to-interactivity."
 			]
 		},
 		{
-			"role": "Back-end Engineer",
+			"role": "Backend Engineer",
 			"company_name": "The Moonshot Factory",
-			"location": "Remote",
+			"location": "Remote (US-based Company)",
 			"start_date": "Sep 2024",
 			"end_date": "Jul 2025",
 			"details": [
 				"Optimized complex multi-table relational queries by migrating core microservices to Neo4j, reducing query latency by 99.5% (60s to <300ms).",
-				"Built a GraphQL authorization framework enabling microservices to declare resource-level access rules, eliminating duplicate logic, and accelerating feature development.",
+				"Created a GraphQL authorization framework enabling microservices to declare resource-level access rules, eliminating duplicate logic, and accelerating feature development, adopted by 5+ services.",
 				"Implemented AWS and GCP service integrations for on-demand and event-based crawling of IT asset data. Enabled continuous, up-to-date inventory insights across cloud environments."
 			]
 		},
 		{
-			"role": "Full-stack Engineer",
+			"role": "Fullstack Engineer",
 			"company_name": "Stack360",
-			"location": "Lahore, Punjab​",
+			"location": "Lahore, Punjab",
 			"start_date": "Nov 2023",
 			"end_date": "Sep 2024",
 			"details": [
-				"Built communication layer for microservices, incorporating techniques like deadlines, retries and dead-letter queues, guaranteeing reliable and resilient message-passing between services.",
-				"Designed a highly-available & idempotency service, generating 1000+ QR codes per hour.",
-				"Built AI-powered CLI tool for marketing department, normalizing 10+ image formats to JPG and reduces file sizes by up to 80%.",
-				"Integrated deep learning models (OpenCV ESPCN) for intelligent image upscaling (upto 3x), outperforming traditional interpolation methods."
+				"Designed communication layer for microservices using RabbitMQ, incorporating techniques like deadlines, retries and dead-letter queues, guaranteeing reliable and resilient message-passing between services.",
+				"Designed a highly-available & idempotent service, generating 1000+ QR codes per hour.",
+				"Built an AI-powered image-processing CLI for marketing: normalizes 10+ formats to JPG (up to 80% smaller) and upscales images up to 3x using OpenCV's ESPCN deep learning model, outperforming traditional interpolation."
 			]
 		},
 		{
-			"role": "Full-stack Engineer",
+			"role": "Fullstack Engineer",
 			"company_name": "OSO Software Outsourcing",
 			"location": "Lahore, Punjab",
 			"start_date": "Mar 2020",
 			"end_date": "Oct 2023",
 			"details": [
-      "Owned end-to-end delivery for 10+ client projects scoping, implementing backend APIs, and shipping production releases.",
-      "Built a backend with 150+ REST endpoints and 400 integration tests in a 3-month period to secure reliable deployments and faster iteration.",
-      "Architected an end-to-end AI candidate screening pipeline using OpenAI, Whisper, and D-ID facial animation. Automated initial interviews for 50+ candidates weekly, significantly reducing HR overhead while maintaining high engagement.",
-      "Built a platform enabling legal firms to dynamically create, sign, and share complex documents, cutting drafting time in half.",
-      "Held sessions with clients to outline scope of work, system requirements and workflow documents for 25+ projects, leading to effective project planning and costing-estimation."
+				"Owned end-to-end delivery for 10+ client projects: led client sessions to define scope, requirements and workflows, produced costing estimates, built backend APIs, and shipped production releases.",
+				"Delivered a backend with 150+ REST endpoints and 400 integration tests in a 3-month period to secure reliable deployments and faster iteration.",
+				"Architected an end-to-end AI candidate screening pipeline using OpenAI, Whisper, and D-ID facial animation. Automated initial interviews for 50+ candidates weekly, significantly reducing HR overhead while maintaining high engagement.",
+				"Architected a platform enabling legal firms to dynamically create, sign, and share complex documents, cutting drafting time in half."
 			]
 		}
 	],
 	"education": [
 		{
 			"school_name": "Pak-AIMS",
-			"degree": "Bachelors of Computer Science (BSCS)",
+			"degree": "Bachelor of Computer Science",
 			"year": 2020
 		}
 	]

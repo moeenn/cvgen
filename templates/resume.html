@@ -4,7 +4,114 @@
 		<meta charset="UTF-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<link href="/public/style.css" rel="stylesheet" />
+		<style>
+			@page {
+				size: A3;
+				margin: 2mm 10mm;
+			}
+
+			.page-break {
+				break-after: page;
+			}
+
+			*,
+			::before,
+			::after {
+				box-sizing: border-box;
+				padding: 0;
+				margin: 0;
+			}
+
+			body {
+				color: #101010;
+			}
+
+			h1,
+			h2,
+			h3,
+			h4,
+			h5,
+			h6 {
+				font-family: "Times New Roman", Times, serif;
+				font-weight: Medium;
+			}
+
+			h3 {
+				font-size: 1.3rem;
+				line-height: 1.6rem;
+				margin-bottom: 0.5rem;
+				padding-bottom: 0.1rem;
+				border-bottom: 1px solid lightgray;
+			}
+
+			p,
+			li,
+			td {
+				font-family: Roboto;
+				font-size: 1rem;
+				line-height: 1.5rem;
+			}
+
+			section {
+				margin-top: 2rem;
+			}
+
+			.intro {
+				h2 {
+					margin-top: 0.2rem;
+					margin-bottom: 0.4rem;
+					font-weight: medium;
+					color: #303030;
+					font-size: 1.2rem;
+				}
+			}
+
+			.location {
+				font-style: italic;
+				margin-right: 1rem;
+			}
+
+			.contact {
+				margin-right: 1rem;
+				text-decoration: none;
+				color: #0044ff;
+				border-left: 1px solid lightgray;
+				padding-left: 1rem;
+			}
+
+			.skill {
+				display: flex;
+				padding-bottom: 0.2rem;
+
+				span.label {
+					min-width: 10rem;
+					font-weight: medium;
+				}
+			}
+
+			ul {
+				list-style-position: outside;
+				padding-inline-start: 1rem;
+				margin-top: 0.2rem;
+				margin-bottom: 1.5rem;
+
+				li {
+					padding-left: 0.3rem;
+				}
+			}
+
+			.italic {
+				font-style: italic;
+			}
+
+			.bold {
+				font-weight: bold;
+			}
+
+			.text-sm {
+				font-size: 0.9rem;
+			}
+		</style>
 		<title>Resume</title>
 	</head>
 
@@ -16,6 +123,7 @@
 			</div>
 
 			<div>
+				<span class="location">{{ data.location }}</span>
 				{% for contact in data.contact %}
 				<a href="{{ contact.link }}" target="_blank" class="contact">
 					{{ contact.text }}</a

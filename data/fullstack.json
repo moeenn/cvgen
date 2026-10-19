@@ -39,7 +39,7 @@
 		},
 		{
 			"name": "Message Brokers",
-			"details": "Kafka, RabbitMQ, Google Pub/Sub"
+			"details": "Kafka, Google Pub/Sub"
 		},
 		{
 			"name": "Cloud & DevOps",
