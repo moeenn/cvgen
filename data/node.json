@@ -1,0 +1,113 @@
+{
+	"name": "Muhammad Moeen",
+	"tagline": "Senior Backend Engineer - Node.js, Distributed Systems, Data Pipelines",
+	"location": "Lahore, Pakistan",
+	"contact": [
+		{
+			"text": "+92 336-4220030",
+			"link": "tel:+923364220030"
+		},
+		{
+			"text": "moeen.v8@gmail.com",
+			"link": "mailto:moeen.v8@gmail.com"
+		},
+		{
+			"text": "linkedin.com/in/moeenn",
+			"link": "https://linkedin.com/in/moeenn"
+		},
+		{
+			"text": "github.com/moeenn",
+			"link": "https://github.com/moeenn"
+		}
+	],
+	"summary": "Senior backend engineer with 6+ years building and leading delivery of data-intensive systems in Node.js and TypeScript: ingestion pipelines, GraphQL/gRPC microservices, and LLM-powered features.",
+	"skills": [
+		{
+			"name": "Languages",
+			"details": "JavaScript, TypeScript, Node.js, Golang, Python, SQL"
+		},
+		{
+			"name": "Backend",
+			"details": "Node.js, REST APIs, GraphQL, gRPC, WebSockets"
+		},
+		{
+			"name": "Message Brokers",
+			"details": "Kafka, RabbitMQ, Google Pub/Sub"
+		},
+		{
+			"name": "Databases",
+			"details": "PostgreSQL, MongoDB, Neo4j, SQL Query Optimization, NoSQL & Relational Database Design"
+		},
+		{
+			"name": "Architecture",
+			"details": "Microservices, Event-Driven Design, Idempotency, DQL, API Integration"
+		},
+		{
+			"name": "Cloud & DevOps",
+			"details": "AWS EC2, AWS RDS, AWS S3, AWS Lightsail, GCP, Docker, Linux, Bash, Git, GitHub Actions"
+		},
+		{
+			"name": "LLM Integration",
+			"details": "OpenAI, Gemini"
+		}
+	],
+	"work_history": [
+		{
+			"role": "Lead Engineer",
+			"company_name": "YourATeam",
+			"location": "Remote (Qatar)",
+			"start_date": "Aug 2025",
+			"end_date": "Present",
+			"details": [
+				"Integrated the Gemini API into a Node.js backend to analyze trends in booking data and auto-generate business insight reports, saving 20+ hours of manual work weekly.",
+				"Engineered a Node.js data ingestion pipeline pulling 100,000+ records daily from services like Airbnb, Booking.com and VRBO, achieving 99%+ sync success through upserts, retries and exponential backoff.",
+				"Built highly-interactive and flexible reporting dashboards related to market performance of short-term rental properties, 30+ distinct reports aiding strategic decisions.",
+				"Optimized mobile user experience by using lightweight techniques like HTMX and Alpine.js, to reduce page sizes by 93% (1MB+ to under 70KB) and improve time-to-interactivity."
+			]
+		},
+		{
+			"role": "Backend Engineer",
+			"company_name": "The Moonshot Factory",
+			"location": "Remote (USA)",
+			"start_date": "Sep 2024",
+			"end_date": "Jul 2025",
+			"details": [
+				"Optimized complex multi-table relational queries by migrating core microservices to Neo4j, reducing query latency by 99.5% (60s to <300ms).",
+				"Created a GraphQL authorization framework enabling microservices to declare resource-level access rules, eliminating duplicate logic, and accelerating feature development, adopted by 5+ services.",
+				"Implemented AWS and GCP service integrations for on-demand and event-based crawling of IT asset data. Enabled continuous, up-to-date inventory insights across cloud environments."
+			]
+		},
+		{
+			"role": "Fullstack Engineer",
+			"company_name": "Stack360",
+			"location": "Lahore, Punjab",
+			"start_date": "Nov 2023",
+			"end_date": "Sep 2024",
+			"details": [
+				"Designed communication layer for Node.js microservices using RabbitMQ, incorporating techniques like deadlines, retries and dead-letter queues, guaranteeing reliable and resilient message-passing between services.",
+				"Designed a highly-available & idempotent service, generating 1000+ QR codes per hour.",
+				"Built an AI-powered image-processing CLI for marketing: normalizes 10+ formats to JPG (up to 80% smaller) and upscales images up to 3x using OpenCV's ESPCN deep learning model, outperforming traditional interpolation."
+			]
+		},
+		{
+			"role": "Fullstack Engineer",
+			"company_name": "OSO Software Outsourcing",
+			"location": "Lahore, Punjab",
+			"start_date": "Mar 2020",
+			"end_date": "Oct 2023",
+			"details": [
+				"Owned end-to-end delivery for 10+ client projects: led client sessions to define scope, requirements and workflows, produced costing estimates, built backend APIs, and shipped production releases.",
+				"Delivered a Node.js backend with 150+ REST endpoints and 400 integration tests in a 3-month period to secure reliable deployments and faster iteration.",
+				"Architected an end-to-end AI candidate screening pipeline using OpenAI, Whisper, and D-ID facial animation. Automated initial interviews for 50+ candidates weekly, significantly reducing HR overhead while maintaining high engagement.",
+				"Architected a platform enabling legal firms to dynamically create, sign, and share complex documents, cutting drafting time in half."
+			]
+		}
+	],
+	"education": [
+		{
+			"school_name": "Pak-AIMS",
+			"degree": "Bachelor of Computer Science",
+			"year": 2020
+		}
+	]
+}
