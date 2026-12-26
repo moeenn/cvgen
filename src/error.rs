@@ -1,4 +1,5 @@
 pub enum Error {
+    ArgMissingError,
     FileReadError(std::io::Error),
     JsonLoadError(serde_json::Error),
     TemplateRenderError(askama::Error),
@@ -12,6 +13,7 @@ impl std::fmt::Display for Error {
             f,
             "{}",
             match self {
+                Error::ArgMissingError => format!("please provide a data json file to continue"),
                 Error::FileReadError(e) => format!("failed to read input file: {}", e),
                 Error::JsonLoadError(e) => format!("failed to load json file: {}", e),
                 Error::TemplateRenderError(e) => format!("failed to render html template: {}", e),

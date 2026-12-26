@@ -8,12 +8,20 @@ use pagedom::{Engine, PdfStandard, RenderOptions};
 use std::{fs, process};
 
 fn run() -> Result<(), Error> {
-    // TODO: read from arguments.
-    let filepath = String::from("./data/golang.json");
+    let args: Vec<String> = std::env::args().skip(1).collect();
+    let filepath = match args.get(0) {
+        Some(p) => p,
+        None => {
+            return Err(Error::ArgMissingError);
+        }
+    };
 
     // render html template.
     let data = ResumeData::load(&filepath)?;
+    println!("[INFO] data loaded");
+
     let html = data.render().map_err(|e| Error::TemplateRenderError(e))?;
+    println!("[INFO] html template rendered");
 
     // render pdf.
     let engine = Engine::new();
@@ -24,15 +32,17 @@ fn run() -> Result<(), Error> {
     let pdf_bytes = engine
         .render_html_with(&html, &opts)
         .map_err(|e| Error::PdfRenderError(e))?;
+    println!("[INFO] pdf content rendered");
 
     // write to disk.
-    fs::write("resume.pdf", pdf_bytes).map_err(|e| Error::PdfWriteError(e))?;
+    fs::write("Resume.pdf", pdf_bytes).map_err(|e| Error::PdfWriteError(e))?;
+    println!("[INFO] pdf file written to disk");
     Ok(())
 }
 
 fn main() {
     if let Err(e) = run() {
-        eprintln!("error: {}", e);
+        eprintln!("[ERROR] {}.", e);
         process::exit(1);
     }
 }
