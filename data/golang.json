@@ -1,6 +1,6 @@
 {
 	"name": "Muhammad Moeen",
-	"tagline": "Senior Backend Engineer - Go, Distributed Systems, Data Pipelines",
+	"tagline": "Senior Backend Engineer - Distributed Systems, Data Pipelines, Desktop Applications",
 	"location": "Lahore, Pakistan",
 	"contact": [
 		{
@@ -20,11 +20,11 @@
 			"link": "https://github.com/moeenn"
 		}
 	],
-	"summary": "Senior backend engineer with 6+ years building and leading delivery of data-intensive systems in Go: ingestion pipelines, GraphQL/gRPC microservices, and LLM-powered features.",
+	"summary": "Senior backend engineer with 6+ years building and leading delivery of data-intensive systems, ingestion pipelines, GraphQL/gRPC microservices, and AI-powered features.",
 	"skills": [
 		{
 			"name": "Languages",
-			"details": "Golang, JavaScript, TypeScript, Python, SQL"
+			"details": "Golang, TypeScript, Rust, SQL"
 		},
 		{
 			"name": "Backend",
@@ -51,7 +51,7 @@
 			"details": "OpenAI, Gemini"
 		}
 	],
-	"work_history": [
+	"experience": [
 		{
 			"role": "Lead Engineer",
 			"company_name": "YourATeam",

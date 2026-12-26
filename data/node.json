@@ -20,11 +20,11 @@
 			"link": "https://github.com/moeenn"
 		}
 	],
-	"summary": "Senior backend engineer with 6+ years building and leading delivery of data-intensive systems in Node.js and TypeScript: ingestion pipelines, GraphQL/gRPC microservices, and LLM-powered features.",
+	"summary": "Senior backend engineer with 6+ years building and leading delivery of data-intensive systems in Node.js and TypeScript: ingestion pipelines, GraphQL/gRPC microservices, and AI-powered features.",
 	"skills": [
 		{
 			"name": "Languages",
-			"details": "JavaScript, TypeScript, Node.js, Golang, Python, SQL"
+			"details": "JavaScript, TypeScript, Node.js, Golang, SQL"
 		},
 		{
 			"name": "Backend",
@@ -51,7 +51,7 @@
 			"details": "OpenAI, Gemini"
 		}
 	],
-	"work_history": [
+	"experience": [
 		{
 			"role": "Lead Engineer",
 			"company_name": "YourATeam",

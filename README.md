@@ -3,12 +3,9 @@
 ## Commands
 
 ```bash
-# install run-time dependencies.
-$ pip install .
-
-# install dev dependencies.
-$ pip install .[dev]
+# build project
+$ cargo build --release
 
 # run project.
-$ python -m main
+$ ./target/release/cvgen
 ```

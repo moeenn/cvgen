@@ -118,13 +118,13 @@
 	<body>
 		<section>
 			<div class="intro">
-				<h1 id="name">{{ data.name }}</h1>
-				<h2 id="tagline">{{ data.tagline }}</h2>
+				<h1 id="name">{{ name }}</h1>
+				<h2 id="tagline">{{ tagline }}</h2>
 			</div>
 
 			<div>
-				<span class="location">{{ data.location }}</span>
-				{% for contact in data.contact %}
+				<span class="location">{{ location }}</span>
+				{% for contact in contact %}
 				<a href="{{ contact.link }}" target="_blank" class="contact">
 					{{ contact.text }}</a
 				>
@@ -133,15 +133,15 @@
 		</section>
 
 		<section>
-			<h3>Professional Summary</h3>
-			<p>{{ data.summary }}</p>
+			<h3>Summary</h3>
+			<p>{{ summary }}</p>
 		</section>
 
 		<section>
 			<h3>Skills</h3>
 
 			<div>
-				{% for skill in data.skills %}
+				{% for skill in skills %}
 				<p class="skill">
 					<span class="label">{{ skill.name }}</span>
 					<span class="details">{{ skill.details }}</span>
@@ -151,10 +151,10 @@
 		</section>
 
 		<section>
-			<h3>Work History</h3>
+			<h3>Experience</h3>
 
-			<div id="work-history">
-				{% for history in data.work_history %}
+			<div id="experience">
+				{% for history in experience %}
 				<div>
 					<div>
 						<div>
@@ -188,7 +188,7 @@
 		<section>
 			<h3>Education</h3>
 
-			{% for ed in data.education %}
+			{% for ed in education %}
 			<div>
 				<div>
 					<div>
